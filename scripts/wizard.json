@@ -1,0 +1,867 @@
+{
+ "_bron": "Uitwerking van de oriëntatie-check (wizard) bij taak 0.1, redactie Kennisplatform Energiehubs, verwerkt op 3 december 2026. 'doel' = waar een actie naar verwijst: taaknummer, S<n> = stap, OVERZICHT, OVER = leeswijzer/vergelijking, leeg = geen pagina.",
+ "titel": "De check",
+ "intro": "Twee korte vragen over jouw situatie. Daarna weet je bij welke stap je instapt en wat je het beste eerst kunt lezen.",
+ "vraag1": "Wat past het beste bij jouw situatie?",
+ "opties": [
+  {
+   "code": "A",
+   "tekst": "Ik heb last van netcongestie en heb nog niet gekeken naar wat ik zelf kan doen"
+  },
+  {
+   "code": "B",
+   "tekst": "Ik heb een probleem of ambitie, heb individueel al verkend, en wil nu samen kijken"
+  },
+  {
+   "code": "C",
+   "tekst": "Ik kan meedoen in een haalbaarheidsonderzoek dat opstart of al loopt"
+  },
+  {
+   "code": "D",
+   "tekst": "Ik werk bij een gemeente of een overkoepelende organisatie"
+  },
+  {
+   "code": "E",
+   "tekst": "Ik ben geïnteresseerd, maar heb nog geen concrete situatie"
+  }
+ ],
+ "vragen2": {
+  "A": {
+   "vraag": "Hoe acuut is je situatie?",
+   "antwoorden": [
+    {
+     "code": "A1",
+     "tekst": "Ik kan nu niet uitbreiden of sta op de wachtlijst"
+    },
+    {
+     "code": "A2",
+     "tekst": "Ik verwacht binnen één tot twee jaar een probleem"
+    }
+   ]
+  },
+  "B": {
+   "vraag": "Zijn er al andere bedrijven bij betrokken?",
+   "antwoorden": [
+    {
+     "code": "B1",
+     "tekst": "Nee, ik ben de eerste"
+    },
+    {
+     "code": "B2",
+     "tekst": "Ja, een paar geïnteresseerden"
+    },
+    {
+     "code": "B3",
+     "tekst": "Ja, er is al een groep"
+    }
+   ]
+  },
+  "C": {
+   "vraag": "Hoe ver is dat onderzoek?",
+   "antwoorden": [
+    {
+     "code": "C1",
+     "tekst": "Wordt gestart, de groep wordt nog gevormd"
+    },
+    {
+     "code": "C2",
+     "tekst": "De analyse loopt"
+    },
+    {
+     "code": "C3",
+     "tekst": "Er ligt een uitkomst, ik moet intekenen"
+    }
+   ]
+  },
+  "D": {
+   "vraag": "Wat is je rol hierin?",
+   "antwoorden": [
+    {
+     "code": "D1",
+     "tekst": "Ik wil initiatieven op gang brengen"
+    },
+    {
+     "code": "D2",
+     "tekst": "Ik ondersteun een lopend initiatief"
+    },
+    {
+     "code": "D3",
+     "tekst": "Ik werk aan beleid of een programma voor meerdere hubs"
+    }
+   ]
+  },
+  "E": {
+   "vraag": "Waar ben je vooral benieuwd naar?",
+   "antwoorden": [
+    {
+     "code": "E1",
+     "tekst": "Wat een energiehub precies is"
+    },
+    {
+     "code": "E2",
+     "tekst": "Welke oplossingsrichtingen er zijn"
+    },
+    {
+     "code": "E3",
+     "tekst": "Hoe het proces verloopt"
+    }
+   ]
+  }
+ },
+ "uitslagen": [
+  {
+   "code": "A1",
+   "persona": "A",
+   "antwoord": "Ik kan nu niet uitbreiden of sta op de wachtlijst",
+   "instap": "Stap 1 - Initiatief",
+   "instap_stap": "S1",
+   "omschrijving": "Ondernemer met netcongestie die nog niet naar eigen maatregelen heeft gekeken. Je kunt nu niet uitbreiden of staat op de wachtlijst.",
+   "waar_sta_je": [
+    "Je zit klem: uitbreiden kan niet en je staat op de wachtlijst. Dat voelt urgent, en dat is het ook. Juist daarom is het goed om te weten dat je zelf vaak sneller resultaat haalt dan via een collectief traject. Een energiehub kost tijd, individuele maatregelen kunnen in veel gevallen sneller gerealiseerd worden. Kijk daarom eerst wat je zelf kunt doen. Dat sluit niet uit dat er ook meerwaarde kan zitten in samenwerking."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Inventariseer wat jouw bedrijf individueel kan doen aan verbruik, opwek, meten en sturen.",
+     "doel": "0.4"
+    },
+    {
+     "tekst": "Vraag bij je netbeheerder na welke alternatieve transportrechten er voor jouw aansluiting zijn",
+     "doel": "0.4"
+    },
+    {
+     "tekst": "Verdiep je parallel in de mogelijke meerwaarde van samenwerking, want individueel en samen sluiten elkaar niet uit",
+     "doel": "S1"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Zeven slimme oplossingen voor bedrijven tegen netcongestie",
+     "url": "https://energiehubs.nl/kennisbank/zeven-oplossingen-rvo"
+    },
+    {
+     "naam": "Contractvormen van de netbeheerder",
+     "url": "https://energiehubs.nl/kennisbank/contractvormen-individueel-en-collectief"
+    },
+    {
+     "naam": "Wat is een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/wat-is-een-energiehub"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Eerste hulp bij netcongestie (DEB)",
+     "url": "https://tools.deb.nl/netcongestie/"
+    },
+    {
+     "naam": "Wegwijzer netcongestie voor ondernemers (RVO)",
+     "url": "https://www.rvo.nl/onderwerpen/netcongestie/wegwijzer-netcongestie-ondernemers"
+    }
+   ]
+  },
+  {
+   "code": "A2",
+   "persona": "A",
+   "antwoord": "Ik verwacht binnen één tot twee jaar een probleem",
+   "instap": "Stap 1 - Initiatief",
+   "instap_stap": "S1",
+   "omschrijving": "Ondernemer met netcongestie die nog niet naar eigen maatregelen heeft gekeken. Je verwacht binnen één tot twee jaar een probleem.",
+   "waar_sta_je": [
+    "Je hebt tijd, en dat is precies wat een collectief traject nodig heeft. Het is altijd goed om als startpunt te kijken wat je zelf kan doen. Daarnaast heb je nu ook de tijd om parallel te kijken of er lokaal gedeelde urgentie en meerwaarde is om samen op te trekken."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Check de congestiestatus van je gebied",
+     "doel": "0.2"
+    },
+    {
+     "tekst": "Vraag je eigen meetdata en aansluitdata op, zodat je weet waar je staat",
+     "doel": "0.3"
+    },
+    {
+     "tekst": "Start bij stap 1 met het in kaart brengen van de lokale urgentie en de meerwaarde van samen optrekken",
+     "doel": "1.1"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Hoe begin je met een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-begin-je-met-een-energiehub"
+    },
+    {
+     "naam": "Wat is netcongestie?",
+     "url": "https://energiehubs.nl/kennisbank/wat-is-netcongestie"
+    },
+    {
+     "naam": "Wat betekent vermogen delen?",
+     "url": "https://energiehubs.nl/kennisbank/wat-betekent-vermogen-delen"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Capaciteitskaart van Netbeheer Nederland",
+     "url": "https://capaciteitskaart.netbeheernederland.nl"
+    },
+    {
+     "naam": "Netburenscan van Stedin",
+     "url": "https://energiehubs.nl/tools/netburenscan"
+    },
+    {
+     "naam": "EAN-codeboek",
+     "url": "https://www.eancodeboek.nl"
+    }
+   ]
+  },
+  {
+   "code": "B1",
+   "persona": "B",
+   "antwoord": "Nee, ik ben de eerste",
+   "instap": "Stap 1 - Initiatief",
+   "instap_stap": "S1",
+   "omschrijving": "Ondernemer die individueel al heeft verkend en nu samen wil kijken. Er zijn nog geen andere bedrijven bij betrokken.",
+   "waar_sta_je": [
+    "Je weet wat je zelf kunt en wilt nu samen verder, maar je staat er nog alleen voor. Je eerste taak is niet overtuigen, maar uitzoeken of de urgentie gedeeld wordt. Zoek één of twee kartrekkers die hier samen met jou de schouders onder willen zetten, voordat je de bredere groep benadert."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Check of er al een initiatief loopt bij jou in de buurt",
+     "doel": "0.6"
+    },
+    {
+     "tekst": "Zoek één of twee kartrekkers die hier samen met jou de schouders onder willen zetten",
+     "doel": "1.2"
+    },
+    {
+     "tekst": "Ga naar stap 1 en onderzoek de lokale animo voor het verkennen van een energiehub",
+     "doel": "1.1"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Hoe begin je met een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-begin-je-met-een-energiehub"
+    },
+    {
+     "naam": "Succesvol samenwerken in een energiehub",
+     "url": "https://energiehubs.nl/kennisbank/samen-werken-energiehub"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Initiatievenradar",
+     "url": "https://energiehubs.nl/initiatieven"
+    },
+    {
+     "naam": "Leidraad voor gesprekken",
+     "url": "https://energiehubs.nl/tools/leidraad-voor-gesprekken"
+    }
+   ]
+  },
+  {
+   "code": "B2",
+   "persona": "B",
+   "antwoord": "Ja, een paar geïnteresseerden",
+   "instap": "Stap 1 - Initiatief",
+   "instap_stap": "S1",
+   "omschrijving": "Ondernemer die individueel al heeft verkend en nu samen wil kijken. Er zijn een paar geïnteresseerden.",
+   "waar_sta_je": [
+    "Er is belangstelling, maar nog geen eigenaarschap. Dit is hét moment om van verkennende gesprekken naar een concreet plan voor de verkenning te bewegen. Vaak helpt het aanwijzen van één aanspreekpunt. En leg contact met overkoepelende organisaties om je initiatief kenbaar te maken. Dat is de stap die nu gezet moet worden."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Spreek af wie het aanspreekpunt is namens het initiatief",
+     "doel": "1.3"
+    },
+    {
+     "tekst": "Check bij parkmanagement, gemeente en provincie of zij kunnen ondersteunen",
+     "doel": "1.4"
+    },
+    {
+     "tekst": "Maak in stap 1 een plan voor de verkenning: aanpak, tijdpad en wie de kosten draagt",
+     "doel": "1.5"
+    },
+    {
+     "tekst": "Is je initiatief concreet en ben je écht aan de slag? Meld je dan aan op de Initiatievenradar en maar je initiatief kenbaar.",
+     "doel": ""
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Succesvol samenwerken in een energiehub",
+     "url": "https://energiehubs.nl/kennisbank/samen-werken-energiehub"
+    },
+    {
+     "naam": "Hoe begin je met een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-begin-je-met-een-energiehub"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Leidraad voor gesprekken",
+     "url": "https://energiehubs.nl/tools/leidraad-voor-gesprekken"
+    },
+    {
+     "naam": "Initiatievenradar",
+     "url": "https://energiehubs.nl/initiatieven"
+    }
+   ]
+  },
+  {
+   "code": "B3",
+   "persona": "B",
+   "antwoord": "Ja, er is al een groep",
+   "instap": "Stap 2 - Groepsvorming",
+   "instap_stap": "S2",
+   "omschrijving": "Ondernemer die individueel al heeft verkend en nu samen wil kijken. Er is al een groep.",
+   "waar_sta_je": [
+    "Er ligt al een groep, dus de vraag is niet meer of er animo is. Nu gaat het om een gedeeld vertrekpunt, een opdracht voor de analyse en de financiering daarvan. Je bevindt je in de beweging stap 2 naar stap 3: van het vormen van een groep naar een plan voor de analyse"
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Leg met de groep vast welk probleem of welke ambitie jullie samenbrengt",
+     "doel": "2.3"
+    },
+    {
+     "tekst": "Organiseer procesbegeleiding als daar behoefte aan is",
+     "doel": "2.5"
+    },
+    {
+     "tekst": "Stel een opdracht voor de analyse op",
+     "doel": "2.5"
+    },
+    {
+     "tekst": "Regel de financiering van de analyse",
+     "doel": "2.6"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "De procesregisseur: de sleutel tot voortgang in je energieproject",
+     "url": "https://energiehubs.nl/kennisbank/procesregisseur"
+    },
+    {
+     "naam": "Succesvol samenwerken in een energiehub",
+     "url": "https://energiehubs.nl/kennisbank/samen-werken-energiehub"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Leidraad voor gesprekken",
+     "url": "https://energiehubs.nl/tools/leidraad-voor-gesprekken"
+    },
+    {
+     "naam": "Collaborative business model-aanpak",
+     "url": "https://energiehubs.nl/tools/collaborative-business-model-aanpak"
+    },
+    {
+     "naam": "Landelijk overzicht subsidies voor energiehubs",
+     "url": "https://energiehubs.nl/tools/landelijk-overzicht-subsidies"
+    }
+   ]
+  },
+  {
+   "code": "C1",
+   "persona": "C",
+   "antwoord": "Wordt gestart, de groep wordt nog gevormd",
+   "instap": "Stap 2 - Groepsvorming",
+   "instap_stap": "S2",
+   "omschrijving": "Ondernemer die kan meedoen in een haalbaarheidsonderzoek. Het onderzoek is net gestart, de groep wordt nog gevormd.",
+   "waar_sta_je": [
+    "Je kunt aanhaken bij een onderzoek dat net begint. Dat is mooi nieuws. Onderzoek wat precies de uitgangspunten van het haalbaarheidsonderzoek zijn, hoe je kunt deelnemen en wat dat van jou vraagt op het gebied van data en budget."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Regel je machtiging voor het uitlezen van meetgegevens alvast, dat scheelt laten tijd",
+     "doel": "3.1"
+    },
+    {
+     "tekst": "Ga in gesprek met de groep over de scope en de uitgangspunten van het onderzoek, en bedenk wat voor jou van belang is",
+     "doel": "2.3"
+    },
+    {
+     "tekst": "Sluit aan bij stap 2 en kom in beweging richting de analysefase",
+     "doel": "S2"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Hoe begin je met een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-begin-je-met-een-energiehub"
+    },
+    {
+     "naam": "Succesvol samenwerken in een energiehub",
+     "url": "https://energiehubs.nl/kennisbank/samen-werken-energiehub"
+    },
+    {
+     "naam": "Hoe gebruik je een energieprofiel",
+     "url": "https://energiehubs.nl/kennisbank/hoe-gebruik-je-een-energieprofiel"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Voorbeeld van een machtigingsformulier",
+     "url": "https://energiehubs.nl/voorbeeld-machtigingsformulier"
+    },
+    {
+     "naam": "Leidraad voor gesprekken",
+     "url": "https://energiehubs.nl/tools/leidraad-voor-gesprekken"
+    }
+   ]
+  },
+  {
+   "code": "C2",
+   "persona": "C",
+   "antwoord": "De analyse loopt",
+   "instap": "Stap 3 - Analyse",
+   "instap_stap": "S3",
+   "omschrijving": "Ondernemer die kan meedoen in een haalbaarheidsonderzoek. De analyse loopt.",
+   "waar_sta_je": [
+    "De analyse loopt al. Het belangrijkste wat jij nu kunt doen is zorgen dat jouw gegevens op tijd beschikbaar zijn. Ontbrekende machtigingen houden de doorlooptijd van de groep op."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Zorg dat je machtiging voor het uitlezen van meetdata rond is",
+     "doel": "3.1"
+    },
+    {
+     "tekst": "Zet je toekomstplannen op een rij, zoals elektrificatie, groei en laadbehoefte",
+     "doel": "3.2"
+    },
+    {
+     "tekst": "Laat je adviesbureau de meetdata ophalen en starten met stap 3: de analyse",
+     "doel": "S3"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Welke data heb je nodig voor een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/welke-data-heb-je-nodig-voor-een-energiehub"
+    },
+    {
+     "naam": "Hoe gebruik je een energieprofiel?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-gebruik-je-een-energieprofiel"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Voorbeeld van een machtigingsformulier",
+     "url": "https://energiehubs.nl/voorbeeld-machtigingsformulier"
+    },
+    {
+     "naam": "EAN-codeboek",
+     "url": "https://www.eancodeboek.nl"
+    },
+    {
+     "naam": "Dataproductencatalogus Het Normo",
+     "url": "https://www.hetnormo.nl"
+    },
+    {
+     "naam": "Infographic: Energiedata-loketten voor energiehubs",
+     "url": "https://energiehubs.nl/tools/infographic-energiedata-loketten-voor-energiehubs"
+    }
+   ]
+  },
+  {
+   "code": "C3",
+   "persona": "C",
+   "antwoord": "Er ligt een uitkomst, ik moet intekenen",
+   "instap": "Stap 3 - Analyse",
+   "instap_stap": "S3",
+   "omschrijving": "Ondernemer die kan meedoen in een haalbaarheidsonderzoek. Er ligt een uitkomst en je moet intekenen.",
+   "waar_sta_je": [
+    "Er ligt een uitkomst en mogelijk al gekozen oplossingsrichting en je moet beslissen of je meedoet. Beoordeel de richting eerst op je eigen situatie: past dit bij mijn bedrijf, mijn ambitie en mijn investeringsruimte. Ga het gesprek aan met de groep wat het betekent om hierbij aan te sluiten. Wat is er nodig qua vervolgstappen?"
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Leg de uitkomst in hoofdlijnen naast je eigen business case: wat kost het je en wat levert het je op",
+     "doel": "3.6"
+    },
+    {
+     "tekst": "Bespreek en onderzoek wat de gekozen richting voor jou betekent, zowel in de vervolgstappen als de uiteindelijke oplossing.",
+     "doel": "3.7"
+    },
+    {
+     "tekst": "Ga naar stap 3 en maak met onderbouwing je eigen afweging of je onderdeel wordt van dit initiatief",
+     "doel": "S3"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Wat levert deelname aan een energiehub mij op?",
+     "url": "https://energiehubs.nl/kennisbank/whats-in-it-for-me"
+    },
+    {
+     "naam": "Contractvormen van de netbeheerder",
+     "url": "https://energiehubs.nl/kennisbank/contractvormen-individueel-en-collectief"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Vergelijking van de oplossingsrichtingen (in het stappenplan)",
+     "url": "https://energiehubs.nl/stappenplan"
+    },
+    {
+     "naam": "Keuzehulp collectieve contracten",
+     "url": "https://energiehubs.nl/tools/keuzehulp-collectieve-contracten"
+    },
+    {
+     "naam": "Infographic over de waarde van een energiehub",
+     "url": "https://energiehubs.nl/tools/infographic-over-de-waarde-van-een-energiehub"
+    }
+   ]
+  },
+  {
+   "code": "D1",
+   "persona": "D",
+   "antwoord": "Ik wil initiatieven op gang brengen",
+   "instap": "Stap 1 - Initiatief",
+   "instap_stap": "S1",
+   "omschrijving": "Medewerker van een gemeente of overkoepelende organisatie. Je wilt initiatieven op gang brengen.",
+   "waar_sta_je": [
+    "Je wilt initiatieven op gang brengen. Je grootste bijdrage zit in het verbinden van ondernemers en faciliteren waar mogelijk, niet in het aandragen van een oplossing. Dit kan zijn in de vorm van procesbegeleiding, ruimte en vergunning, netwerk, financiële middelen en in sommige gevallen zelfs participatie. Daarnaast kan een gemeente als geen ander vanuit een brede blik op het vraagstuk kijken en maatschappelijke belangen bij elkaar brengen, zoals energie en ruimtelijke inpassing."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Breng in kaart waar de congestie en de bedrijvigheid in jouw gebied samenvallen",
+     "doel": "0.2"
+    },
+    {
+     "tekst": "Check of er initiatieven lopen die je kunt ondersteunen",
+     "doel": "0.6"
+    },
+    {
+     "tekst": "Bespreek welke rol jouw organisatie wilt invullen voor energiehub initiatieven, met welke vormen van ondersteuning en welke manier van samenwerken",
+     "doel": "1.4"
+    },
+    {
+     "tekst": "Verdiep je in de stappen die onderdeel zijn van de verkenning van een energiehub, zodat je dat mee kunt nemen in het gesprek met initiatieven",
+     "doel": "S1"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Hoe begin je met een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-begin-je-met-een-energiehub"
+    },
+    {
+     "naam": "De procesregisseur: de sleutel tot voortgang in je energieproject",
+     "url": "https://energiehubs.nl/kennisbank/procesregisseur"
+    },
+    {
+     "naam": "Rapport: Lessen uit de praktijk van de eerste energiehubs",
+     "url": "https://energiehubs.nl/kennisbank/lessen-uit-de-praktijk-van-de-eerste-energiehubs"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Capaciteitskaart van Netbeheer Nederland",
+     "url": "https://capaciteitskaart.netbeheernederland.nl"
+    },
+    {
+     "naam": "Initiatievenradar",
+     "url": "https://energiehubs.nl/initiatieven"
+    },
+    {
+     "naam": "Overzicht instrumentarium voor gemeentes",
+     "url": "https://energiehubs.nl/tools/instrumentarium-gemeente"
+    },
+    {
+     "naam": "Rapport: Rol van de gemeente bij netcongestie (RVO)",
+     "url": "https://www.rvo.nl/sites/default/files/2025-05/Rol%20van%20de%20gemeente%20bij%20Netcongestie.pdf"
+    }
+   ]
+  },
+  {
+   "code": "D2",
+   "persona": "D",
+   "antwoord": "Ik ondersteun een lopend initiatief",
+   "instap": "Stap 2 - Groepsvorming",
+   "instap_stap": "S2",
+   "omschrijving": "Medewerker van een gemeente of overkoepelende organisatie. Je ondersteunt een lopend initiatief.",
+   "waar_sta_je": [
+    "Er loopt al een initiatief en jij kunt versnellen. Dat doe je meestal met middelen en toegang: procesbegeleiding beschikbaar stellen, meefinancieren aan de analyse, of deuren openen bij provincie en netbeheerder."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Vraag het initiatief waar het vastloopt: menskracht, geld of toegang",
+     "doel": ""
+    },
+    {
+     "tekst": "Verken welke subsidies en andere hulpmiddelen je beschikbaar kunt stellen",
+     "doel": "1.6"
+    },
+    {
+     "tekst": "Sluit aan bij de stap waar het initiatief zich in bevindt en help daar concreet mee",
+     "doel": "OVERZICHT"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Zo werkt een gebiedsgerichte aanpak",
+     "url": "https://energiehubs.nl/kennisbank/zo-werkt-een-gebiedsgerichte-aanpak"
+    },
+    {
+     "naam": "Rapport: Lessen uit de praktijk van de eerste energiehubs",
+     "url": "https://energiehubs.nl/kennisbank/lessen-uit-de-praktijk-van-de-eerste-energiehubs"
+    },
+    {
+     "naam": "Podcast over gebiedsgerichte aanpak",
+     "url": "https://energiehubs.nl/kennisbank/podcast-9"
+    },
+    {
+     "naam": "Podcast over het gemeente perspectief",
+     "url": "nog te publiceren"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Overzicht instrumentarium voor gemeentes",
+     "url": "https://energiehubs.nl/tools/instrumentarium-gemeente"
+    },
+    {
+     "naam": "Rapport: Rol van de gemeente bij netcongestie (RVO)",
+     "url": "https://www.rvo.nl/sites/default/files/2025-05/Rol%20van%20de%20gemeente%20bij%20Netcongestie.pdf"
+    },
+    {
+     "naam": "Landelijk overzicht subsidies voor energiehubs",
+     "url": "https://energiehubs.nl/tools/landelijk-overzicht-subsidies"
+    },
+    {
+     "naam": "Overzicht financieringsmiddelen",
+     "url": "https://energiehubs.nl/tools/overzicht-financieringsmiddelen"
+    }
+   ]
+  },
+  {
+   "code": "D3",
+   "persona": "D",
+   "antwoord": "Ik werk aan beleid of een programma voor meerdere hubs",
+   "instap": "Eerst inlezen",
+   "instap_stap": "",
+   "omschrijving": "Medewerker van een gemeente of overkoepelende organisatie. Je werkt aan beleid of een programma voor meerdere hubs.",
+   "waar_sta_je": [
+    "Dit stappenplan gaat over het realiseren van één hub. Jouw vraag is gebiedsgericht: waar kunnen hubs ontstaan en wie zou met wie kunnen samenwerken. Dat vraagt een andere ingang en een gebiedsgerichte aanpak, waarbij je met het opbouwen van samenwerking met verschillende stakeholders de basis kunt leggen."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Breng het gebied in kaart: welke opgaven spelen er, waar zit de urgentie en wie zijn de belangrijkste spelers",
+     "doel": "0.2"
+    },
+    {
+     "tekst": "Bouw een lokaal ecosysteem op met ondernemers, netbeheerder, provincie, en leg daarmee de basis voor een lokale energievisie",
+     "doel": ""
+    },
+    {
+     "tekst": "Faciliteer een community waarin initiatieven van elkaar leren, en gebruik het stappenplan daarna per initiatief",
+     "doel": ""
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Zo werkt een gebiedsgerichte aanpak",
+     "url": "https://energiehubs.nl/kennisbank/zo-werkt-een-gebiedsgerichte-aanpak"
+    },
+    {
+     "naam": "‘Slimme energiehubs beginnen met breder kijken’",
+     "url": "https://energiehubs.nl/kennisbank/slimme-energiehubs-beginnen-met-breder-kijken"
+    },
+    {
+     "naam": "Rapport: Lessen uit de praktijk van de eerste energiehubs",
+     "url": "https://energiehubs.nl/kennisbank/lessen-uit-de-praktijk-van-de-eerste-energiehubs"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Capaciteitskaart van Netbeheer Nederland",
+     "url": "https://capaciteitskaart.netbeheernederland.nl"
+    },
+    {
+     "naam": "Initiatievenradar",
+     "url": "https://energiehubs.nl/initiatieven"
+    },
+    {
+     "naam": "Overzicht instrumentarium voor gemeentes",
+     "url": "https://energiehubs.nl/tools/instrumentarium-gemeente"
+    },
+    {
+     "naam": "Routekaart Samenwerken in energiehubs",
+     "url": "https://energiehubs.nl/tools/routekaart-samenwerken"
+    }
+   ]
+  },
+  {
+   "code": "E1",
+   "persona": "E",
+   "antwoord": "Wat een energiehub precies is",
+   "instap": "Eerst inlezen",
+   "instap_stap": "",
+   "omschrijving": "Geïnteresseerde zonder concrete situatie. Je wilt weten wat een energiehub precies is.",
+   "waar_sta_je": [
+    "Je oriënteert je nog. Begin bij de basis: wat een energiehub is, wat netcongestie is, en welke waarde collectieve oplossingen kunnen brengen. Lees je daarna in hoe het stappenplan werkt en hoe je aan de slag gaat, mocht je daar interesse in hebben."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Lees de basisartikelen hieronder",
+     "doel": "0.5"
+    },
+    {
+     "tekst": "Luister onze Energiehubs Podcast, daar staat vaak een praktijkverhaal centraal",
+     "doel": ""
+    },
+    {
+     "tekst": "Kijk op de capaciteitskaart hoe het er in jouw regio voor staat",
+     "doel": "0.2"
+    },
+    {
+     "tekst": "Kijk welke initiatieven er al in jouw regio lopen",
+     "doel": "0.6"
+    },
+    {
+     "tekst": "Kom terug bij stap 0 zodra je een concrete situatie hebt",
+     "doel": "S0"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Wat is een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/wat-is-een-energiehub"
+    },
+    {
+     "naam": "Wat is netcongestie?",
+     "url": "https://energiehubs.nl/kennisbank/wat-is-netcongestie"
+    },
+    {
+     "naam": "Wat betekent vermogen delen?",
+     "url": "https://energiehubs.nl/kennisbank/wat-betekent-vermogen-delen"
+    },
+    {
+     "naam": "Energiehubs Podcast",
+     "url": "https://energiehubs.nl/podcast"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Capaciteitskaart van Netbeheer Nederland",
+     "url": "https://capaciteitskaart.netbeheernederland.nl"
+    },
+    {
+     "naam": "Initiatievenradar",
+     "url": "https://energiehubs.nl/initiatieven"
+    },
+    {
+     "naam": "Definitiestudie van een energiehub",
+     "url": "https://energiehubs.nl/tools/definitiestudie-van-een-energiehueb"
+    }
+   ]
+  },
+  {
+   "code": "E2",
+   "persona": "E",
+   "antwoord": "Welke oplossingsrichtingen er zijn",
+   "instap": "Eerst lezen",
+   "instap_stap": "",
+   "omschrijving": "Geïnteresseerde zonder concrete situatie. Je wilt weten welke oplossingsrichtingen er zijn.",
+   "waar_sta_je": [
+    "Je wilt weten wat er mogelijk is. Het is daarbij van belang om te begrijpen dat je zowel met individuele als met collectieve oplossingen aan de slag kunt. Er zijn vijf collectieve oplossingsrichtingen, en die verschillen sterk in wat je regelt, wat het kost, hoe lang het duurt en welke verplichtingen erbij horen. De vergelijkingstabel in het stappenplan laat dat in één oogopslag zien."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Bekijk de vergelijking van de vijf oplossingsrichtingen",
+     "doel": "OVER"
+    },
+    {
+     "tekst": "Lees je in de verschillende contractvormen van de netbeheerder",
+     "doel": "0.5"
+    },
+    {
+     "tekst": "Luister onze Energiehubs Podcast, daar staat vaak een praktijkverhaal centraal met verschillende oplossingen",
+     "doel": ""
+    },
+    {
+     "tekst": "Bekijk ook eens stap 3 van het stappenplan, daar wordt de keuze gemaakt",
+     "doel": "3.7"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Contractvormen van de netbeheerder",
+     "url": "https://energiehubs.nl/kennisbank/contractvormen-individueel-en-collectief"
+    },
+    {
+     "naam": "Wat betekent vermogen delen?",
+     "url": "https://energiehubs.nl/kennisbank/wat-betekent-vermogen-delen"
+    },
+    {
+     "naam": "Energiehubs Podcast",
+     "url": "https://energiehubs.nl/podcast"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Vergelijking van de oplossingsrichtingen (in het stappenplan)",
+     "url": "https://energiehubs.nl/stappenplan"
+    },
+    {
+     "naam": "Keuzehulp collectieve contracten",
+     "url": "https://energiehubs.nl/tools/keuzehulp-collectieve-contracten"
+    }
+   ]
+  },
+  {
+   "code": "E3",
+   "persona": "E",
+   "antwoord": "Hoe het proces verloopt",
+   "instap": "Stappenplan & praktijkverhalen",
+   "instap_stap": "",
+   "omschrijving": "Geïnteresseerde zonder concrete situatie. Je wilt weten hoe het proces verloopt.",
+   "waar_sta_je": [
+    "Je wilt weten hoe zo’n traject verloopt. Het stappenplan leest van 0 naar 9, maar zo gaat het zelden: stappen lopen parallel en je komt regelmatig terug op een eerdere keuze. De praktijkverhalen laten zien hoe dat echt gaat."
+   ],
+   "waar_begin_je": [
+    {
+     "tekst": "Loop het stappenplan op hoofdlijnen door van stap 1 tot en met 9",
+     "doel": "OVERZICHT"
+    },
+    {
+     "tekst": "Lees enkele praktijkverhalen om te zien hoe het in het echt loopt",
+     "doel": ""
+    },
+    {
+     "tekst": "Luister een podcast, daarin staat vaak een praktijkverhaal centraal",
+     "doel": ""
+    },
+    {
+     "tekst": "Begin bij stap 1 om te zien hoe een initiatief ontstaat",
+     "doel": "S1"
+    }
+   ],
+   "wat_lees_je": [
+    {
+     "naam": "Praktijkverhalen en cases",
+     "url": "https://energiehubs.nl/kennisbank?tags=cases"
+    },
+    {
+     "naam": "Hoe begin je met een energiehub?",
+     "url": "https://energiehubs.nl/kennisbank/hoe-begin-je-met-een-energiehub"
+    },
+    {
+     "naam": "Rapport: Lessen uit de praktijk van de eerste energiehubs",
+     "url": "https://energiehubs.nl/kennisbank/lessen-uit-de-praktijk-van-de-eerste-energiehubs"
+    },
+    {
+     "naam": "Energiehub Podcast",
+     "url": "https://energiehubs.nl/podcast"
+    }
+   ],
+   "tools": [
+    {
+     "naam": "Initiatievenradar",
+     "url": "https://energiehubs.nl/initiatieven"
+    },
+    {
+     "naam": "Routekaart Samenwerken in energiehubs",
+     "url": "https://energiehubs.nl/tools/routekaart-samenwerken"
+    }
+   ]
+  }
+ ]
+}

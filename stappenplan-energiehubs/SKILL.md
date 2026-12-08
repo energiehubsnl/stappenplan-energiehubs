@@ -1,6 +1,6 @@
 ---
 name: stappenplan-energiehubs
-description: Het volledige Stappenplan Energiehubs (versie 3.0) van het Kennisplatform Energiehubs (energiehubs.nl) - 10 stappen in 5 fasen, 187 checklist-items, algemeen en per oplossingsrichting (GTO, G-CSC, gesloten systeem/GDS, cable pooling, directe lijn), met exitcriteria, uitleg per taak, tools, artikelen, rollen en een vergelijking van de oplossingsrichtingen. Gebruik deze skill altijd als iemand vraagt hoe je een energiehub opzet of verder brengt, waar een initiatief staat en wat de volgende stap is, welke taken of checklist bij een stap horen, welke oplossingsrichting past bij netcongestie op een bedrijventerrein, wie welke rol heeft (procesregisseur, netbeheerder, operator), of hoe je samen met netburen capaciteit deelt - ook als het woord 'stappenplan' niet valt. Ook voor vragen over groepstransportovereenkomst, groepscapaciteitsbeperkingscontract, coöperatie of BV voor een hub, businessplan of uitvraag voor een energiehub, en Engelstalige vragen over Dutch energy hubs.
+description: Het volledige Stappenplan Energiehubs (versie 3.0) van het Kennisplatform Energiehubs (energiehubs.nl) - 10 stappen in 5 fasen, 187 checklist-items, algemeen en per oplossingsrichting (GTO, G-CSC, gesloten systeem/GDS, cable pooling, directe lijn), met uitleg per taak, tools, artikelen, rollen, een vergelijking van de oplossingsrichtingen en de oriëntatie-check (waar begin je, zelf of samen). Gebruik deze skill altijd als iemand vraagt hoe je een energiehub opzet of verder brengt, waar je begint of wat de volgende stap is, welke taken of checklist bij een stap horen, welke oplossingsrichting past bij netcongestie op een bedrijventerrein, wie welke rol heeft (procesregisseur, netbeheerder, operator), of hoe je samen met netburen capaciteit deelt - ook als het woord 'stappenplan' niet valt. Ook voor vragen over groepstransportovereenkomst, groepscapaciteitsbeperkingscontract, coöperatie of BV voor een hub, businessplan of uitvraag voor een energiehub, en Engelstalige vragen over Dutch energy hubs.
 ---
 
 # Stappenplan Energiehubs
@@ -54,7 +54,7 @@ Lees alleen wat je nodig hebt; de stapbestanden zijn lang.
 | `references/leeswijzer.md` | Hoe je het stappenplan leest, domeinen, de vijf oplossingsrichtingen | Uitleg over de opbouw |
 | `references/vergelijking-oplossingsrichtingen.md` | Tabel: wat regel je, contract, infrastructuur, toestemming, entiteit, investering, doorlooptijd, verplichtingen | Een oplossingsrichting kiezen of uitleggen |
 | `references/rollen.md` | Wie doet wat en in welke fase (leidend of betrokken) | Vragen over rollen en partijen |
-| `references/wizard.md` | De oriëntatie-check (wizard): wat je nu al kunt gebruiken en wat later volgt | Vragen als "waar begin ik?" of "kan ik dit zelf of moet ik samenwerken?" |
+| `references/wizard.md` | De oriëntatie-check (wizard): twee vragen, 14 uitslagen met instapstap, acties, leesroute en tools | Vragen als "waar begin ik?" of "kan ik dit zelf of moet ik samenwerken?" |
 
 Het rollenoverzicht nummert de **fasen** 0–4, niet de stappen: 0 Oriënteren (stap 0), 1 Verkennen (stap 1–3), 2 Plan & Ontwerp (stap 4–5), 3 Realiseren (stap 6–7), 4 Exploiteren (stap 8–9).
 
@@ -77,7 +77,7 @@ Gebruik de vergelijkingstabel. Zeg erbij dat de richtingen niet van gelijke aard
 Zoek de taak in `checklist-index.md`, lees het blok in het stapbestand en geef de uitleg, de concrete stappen (*Hoe doe je dit?*), tips en aandachtspunten, plus de tools en artikelen met link.
 
 **Waar begin ik? Zelf of samen?**
-Zie `references/wizard.md`. De interactieve oriëntatie-check is nog niet in deze skill opgenomen; gebruik tot die tijd stap 0 (vooral taak 0.1 met de startpunten per doelgroep, 0.4 individuele maatregelen en 0.7 vertrekpunt).
+Neem de oriëntatie-check af volgens `references/wizard.md`: vraag 1 (welke situatie, A–E), de vervolgvraag, en dan de uitslag met instappunt, acties (met de taak of stap waar ze naar verwijzen), leesroute en tools. Ga daarna verder in het stapbestand van de instapstap. Voor meer diepgang: taak 0.4 (individuele maatregelen) en 0.7 (vertrekpunt) in stap 0.
 
 ## Zo schrijf je antwoorden
 
@@ -92,6 +92,6 @@ Zie `references/wizard.md`. De interactieve oriëntatie-check is nog niet in dez
 
 ## Bron
 
-Skillversie 3.0.2 (3.0 = versie van het stappenplan, laatste cijfer = verbeteringen aan de skill).
+Skillversie 3.0.3 (3.0 = versie van het stappenplan, laatste cijfer = verbeteringen aan de skill).
 
 Stappenplan Energiehubs, versie 3.0 (december 2026), Kennisplatform Energiehubs - https://energiehubs.nl/stappenplan. Licentie: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/): gebruik en aanpassen mag met bronvermelding, aangepaste versies deel je onder dezelfde licentie. Broncode en updates: https://github.com/energiehubsnl/stappenplan-energiehubs. De toolkit met afvinkposter, het stappenplan als PDF en een presentatie staat in `references/overzicht.md`.

@@ -2,7 +2,7 @@
 
 # Stappenplan Energiehubs als Claude-skill
 
-**Versie 3.0.2** · inhoud: Stappenplan Energiehubs versie 3.0 (energiehubs.nl, december 2026) · [wijzigingen](CHANGELOG.md)
+**Versie 3.0.3** · inhoud: Stappenplan Energiehubs versie 3.0 (energiehubs.nl, december 2026) · [wijzigingen](CHANGELOG.md)
 
 *English summary: see [English](#english) below.*
 
@@ -31,8 +31,7 @@ Versie 3.0 van het stappenplan, zoals het op 8 december 2026 op energiehubs.nl s
 - per stap het doel, *wanneer is deze stap compleet* en *goed om te weten*
 - per taak de uitleg, *hoe doe je dit?*, welke experts kunnen helpen, tips en aandachtspunten, tools en artikelen
 - de leeswijzer, de vergelijkingstabel van de oplossingsrichtingen en het rollenoverzicht
-
-Nog niet opgenomen: de **oriëntatie-check** (wizard) over wat je zelf kunt doen en wanneer je gaat samenwerken. Die volgt in een volgende versie. Tot die tijd gebruikt de skill de inhoud van stap 0.
+- de **oriëntatie-check** (wizard) bij taak 0.1: twee vragen over je situatie en 14 uitslagen, met de stap waar je instapt, wat je eerst doet, wat je leest en welke tools helpen. De rode draad: wat kun je zelf doen, en wanneer ga je samenwerken? Claude neemt de check af als gesprek.
 
 ## Installeren
 
@@ -64,7 +63,7 @@ stappenplan-energiehubs/        de skill
     ├── leeswijzer.md
     ├── vergelijking-oplossingsrichtingen.md
     ├── rollen.md
-    └── wizard.md               oriëntatie-check (volgt)
+    └── wizard.md               oriëntatie-check: vragen en uitslagen
 scripts/                        de inhoud opnieuw ophalen van energiehubs.nl
 ```
 
@@ -80,7 +79,7 @@ pip install -r scripts/requirements.txt
 python scripts/fetch_live.py /tmp/stappenplan-crawl && python scripts/build_skill.py /tmp/stappenplan-crawl
 ```
 
-`SKILL.md` en `references/wizard.md` worden met de hand bijgehouden. Wijzigingen staan in [CHANGELOG.md](CHANGELOG.md).
+`SKILL.md` wordt met de hand bijgehouden. `references/wizard.md` bouw je met `python scripts/build_wizard.py` uit `scripts/wizard.json` (de uitwerking van de check), na `build_skill.py`. Wijzigingen staan in [CHANGELOG.md](CHANGELOG.md).
 
 ## Versies
 
@@ -120,7 +119,7 @@ This repository contains the [Stappenplan Energiehubs](https://energiehubs.nl/st
 
 An energy hub is a group of businesses, often on a business park, that share grid capacity and coordinate how they generate, store and use electricity. In the Netherlands this is one of the main answers to grid congestion.
 
-**Version.** 3.0.2. The version number follows the roadmap: 3.0 is the version of the Stappenplan on energiehubs.nl that the skill is based on, and the last number counts improvements to the skill itself. A new roadmap version on the website (for example 3.1) restarts the count (3.1.0).
+**Version.** 3.0.3. The version number follows the roadmap: 3.0 is the version of the Stappenplan on energiehubs.nl that the skill is based on, and the last number counts improvements to the skill itself. A new roadmap version on the website (for example 3.1) restarts the count (3.1.0).
 
 **What's included.** Version 3.0 of the roadmap, as published on energiehubs.nl on December 8, 2026:
 
@@ -129,8 +128,7 @@ An energy hub is a group of businesses, often on a business park, that share gri
 - for each step: the goal, when the step is complete, and practical notes
 - for each task: an explanation, how to do it, which experts can help, tips and warnings, and related tools and articles
 - a reading guide, a comparison table of the solution types and an overview of roles
-
-Not yet included: the orientation check (wizard) on what you can do on your own and when to team up with others. It will follow in a later version.
+- the orientation check (wizard): two questions about your situation and 14 outcomes, each with the step to start at, first actions, reading list and tools. Its common thread: what can you do on your own, and when should you team up? Claude runs the check as a conversation.
 
 **Example questions.** "We are eight companies and just finished the analysis. What is our next step?" · "Make a task list for step 4 if we go for a GTO." · "What is the difference between cable pooling and a direct line?"
 
