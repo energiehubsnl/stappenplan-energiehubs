@@ -2,6 +2,8 @@
 
 # Stappenplan Energiehubs als Claude-skill
 
+**Versie 3.0.2** · inhoud: Stappenplan Energiehubs versie 3.0 (energiehubs.nl, december 2026) · [wijzigingen](CHANGELOG.md)
+
 *English summary: see [English](#english) below.*
 
 Het [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) van het Kennisplatform Energiehubs, als skill voor [Claude](https://claude.ai). Met deze skill kent Claude het hele stappenplan: alle stappen, alle checklist-items en de uitleg erbij. Je kunt dan bijvoorbeeld vragen:
@@ -80,6 +82,15 @@ python scripts/fetch_live.py /tmp/stappenplan-crawl && python scripts/build_skil
 
 `SKILL.md` en `references/wizard.md` worden met de hand bijgehouden. Wijzigingen staan in [CHANGELOG.md](CHANGELOG.md).
 
+## Versies
+
+Het versienummer heeft de vorm **3.0.x**:
+
+- **3.0** is de versie van het stappenplan op energiehubs.nl waarop de skill is gebaseerd. Zolang de skill op stappenplan versie 3.0 is gebaseerd, begint het versienummer met 3.0.
+- **x** telt de verbeteringen aan de skill zelf: betere instructies, aanvullingen zoals de oriëntatie-check, of lessen uit het gebruik.
+
+Verschijnt er een nieuwe versie van het stappenplan op de website, dan volgt de skill: bij stappenplan 3.1 wordt het 3.1.0. Elke versie staat als [release](../../releases) met het bijbehorende `.skill`-bestand.
+
 ## Let op
 
 Deze skill is een momentopname. Regels en producten van netbeheerders veranderen snel; [energiehubs.nl/stappenplan](https://energiehubs.nl/stappenplan) is altijd leidend. Claude kan fouten maken: controleer belangrijke beslissingen bij je netbeheerder, adviseur of procesregisseur.
@@ -108,6 +119,8 @@ Het [Kennisplatform Energiehubs](https://energiehubs.nl) helpt ondernemers, over
 This repository contains the [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) (energy hub roadmap) of the Dutch Kennisplatform Energiehubs, packaged as a skill for [Claude](https://claude.ai). With the skill installed, Claude knows the complete roadmap: every step, every checklist item and the guidance that goes with it. It answers in the language of your question and links to the relevant pages on energiehubs.nl. The content itself is in Dutch.
 
 An energy hub is a group of businesses, often on a business park, that share grid capacity and coordinate how they generate, store and use electricity. In the Netherlands this is one of the main answers to grid congestion.
+
+**Version.** 3.0.2. The version number follows the roadmap: 3.0 is the version of the Stappenplan on energiehubs.nl that the skill is based on, and the last number counts improvements to the skill itself. A new roadmap version on the website (for example 3.1) restarts the count (3.1.0).
 
 **What's included.** Version 3.0 of the roadmap, as published on energiehubs.nl on December 8, 2026:
 
