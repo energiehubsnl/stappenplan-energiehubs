@@ -34,7 +34,7 @@ Nog niet opgenomen: de **oriëntatie-check** (wizard) over wat je zelf kunt doen
 
 Download `stappenplan-energiehubs.skill` bij de nieuwste [release](../../releases/latest).
 
-**Claude (web en desktop-app).** Ga naar Instellingen, onderdeel Skills, en upload het bestand. Skills zijn beschikbaar op de betaalde abonnementen; in een organisatie moet de beheerder skills aanzetten.
+**Claude (web en desktop-app).** Ga naar Instellingen, onderdeel Skills, en upload het bestand. Zie je die optie niet, dan staan skills voor jouw account nog uit; in een organisatie regelt de beheerder dat.
 
 **Claude Code.** Zet de map `stappenplan-energiehubs/` in je skills-map:
 
