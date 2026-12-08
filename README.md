@@ -86,6 +86,17 @@ Deze skill is een momentopname. Regels en producten van netbeheerders veranderen
 
 Zie je iets wat niet klopt in het stappenplan? Laat het weten via de feedbackknop op [energiehubs.nl/stappenplan](https://energiehubs.nl/stappenplan) of via [info@energiehubs.nl](mailto:info@energiehubs.nl).
 
+## Licentie
+
+[![CC BY-SA 4.0](https://img.shields.io/badge/licentie-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.nl)
+
+Deze repository valt onder [Creative Commons Naamsvermelding-GelijkDelen 4.0 Internationaal (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Je mag de skill en de inhoud vrij gebruiken, delen en aanpassen, ook commercieel, als je:
+
+- **de bron vermeldt**: Stappenplan Energiehubs, Kennisplatform Energiehubs, met een link naar https://energiehubs.nl/stappenplan en naar de licentie, en aangeeft wat je hebt veranderd;
+- **gelijk deelt**: deel je een aangepaste versie, dan doe je dat onder dezelfde licentie. Zo blijft het stappenplan altijd openbaar.
+
+Naam en logo van het Kennisplatform Energiehubs vallen niet onder de licentie. De volledige tekst staat in [LICENSE](LICENSE).
+
 ## Over het Kennisplatform Energiehubs
 
 Het [Kennisplatform Energiehubs](https://energiehubs.nl) helpt ondernemers, overheden en adviseurs op weg met praktische kennis, tools en voorbeelden over energiehubs. Een initiatief van het Ministerie van Economische Zaken en Klimaat, Rijksdienst voor Ondernemend Nederland (RVO), Netbeheer Nederland en het Programma Verduurzaming Bedrijventerreinen (PVB).
@@ -113,5 +124,7 @@ Not yet included: the orientation check (wizard) on what you can do on your own 
 **Installation.** Download `stappenplan-energiehubs.skill` from the latest [release](../../releases/latest). In Claude (web or desktop app), upload it under Settings → Skills. In Claude Code, copy the folder `stappenplan-energiehubs/` to `~/.claude/skills/`.
 
 **Please note.** The skill is a snapshot. Grid operator rules and products change quickly, so [energiehubs.nl/stappenplan](https://energiehubs.nl/stappenplan) is always leading. Claude can make mistakes: check important decisions with your grid operator, advisor or process manager. Feedback is welcome at [info@energiehubs.nl](mailto:info@energiehubs.nl).
+
+**License.** This repository is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may use, share and adapt it, also commercially, as long as you credit "Stappenplan Energiehubs, Kennisplatform Energiehubs" with a link to energiehubs.nl/stappenplan, and share adapted versions under the same license. The name and logo of the Kennisplatform Energiehubs are not covered by the license.
 
 **About.** The Kennisplatform Energiehubs helps entrepreneurs, governments and advisors with practical knowledge, tools and examples on energy hubs. It is an initiative of the Dutch Ministry of Economic Affairs and Climate Policy, the Netherlands Enterprise Agency (RVO), Netbeheer Nederland and the Programma Verduurzaming Bedrijventerreinen (PVB). [About us (EN)](https://energiehubs.nl/en-en/knowledge-platform-energyhubs)

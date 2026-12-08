@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 – 8 december 2026
+
+- Licentie CC BY-SA 4.0 toegevoegd (LICENSE, README, SKILL.md)
+- README: Engelse samenvatting
+
 ## 1.0.0 – 8 december 2026
 
 Eerste versie.

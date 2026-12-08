@@ -92,4 +92,4 @@ Zie `references/wizard.md`. De interactieve oriëntatie-check is nog niet in dez
 
 ## Bron
 
-Stappenplan Energiehubs, versie 3.0 (december 2026), Kennisplatform Energiehubs - https://energiehubs.nl/stappenplan. De toolkit met afvinkposter, het stappenplan als PDF en een presentatie staat in `references/overzicht.md`.
+Stappenplan Energiehubs, versie 3.0 (december 2026), Kennisplatform Energiehubs - https://energiehubs.nl/stappenplan. Licentie: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/): gebruik en aanpassen mag met bronvermelding, aangepaste versies deel je onder dezelfde licentie. Broncode en updates: https://github.com/energiehubsnl/stappenplan-energiehubs. De toolkit met afvinkposter, het stappenplan als PDF en een presentatie staat in `references/overzicht.md`.
