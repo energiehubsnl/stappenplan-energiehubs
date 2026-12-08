@@ -6,6 +6,16 @@
 
 *English summary: see [English](#english) below.*
 
+## In het kort
+
+**Wat is een skill?** Een soort spiekbriefje voor een AI-assistent zoals Claude. Hierin staat het Stappenplan Energiehubs. De assistent weet dan precies wat erin staat en hoeft niet te gokken.
+
+**Hoe werk je ermee?** Download het bestand `stappenplan-energiehubs.skill` bij [Releases](../../releases/latest) en zet het in Claude, bij Instellingen › Skills. Daarna stel je gewoon je vraag, bijvoorbeeld *"Wij zijn met vijf bedrijven, wat is onze volgende stap?"* Claude pakt het spiekbriefje er zelf bij.
+
+**Wat heb je eraan?** Antwoorden die kloppen met wat op energiehubs.nl staat, met de juiste stap, taak en link erbij. Je hoeft niet zelf alles door te lezen. En de skill is openbaar: iedereen mag hem gebruiken.
+
+**Werkt het ook in ChatGPT?** Ja, als je een zakelijk abonnement hebt (Business, Enterprise of Edu): ChatGPT gebruikt hetzelfde soort skills. Zie [Installeren](#installeren).
+
 Het [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) van het Kennisplatform Energiehubs, als skill voor [Claude](https://claude.ai). Met deze skill kent Claude het hele stappenplan: alle stappen, alle checklist-items en de uitleg erbij. Je kunt dan bijvoorbeeld vragen:
 
 - *"We zijn met acht bedrijven en hebben net de analyse gedaan. Wat is onze volgende stap?"*
@@ -38,6 +48,8 @@ Versie 3.0 van het stappenplan, zoals het op 8 december 2026 op energiehubs.nl s
 Download `stappenplan-energiehubs.skill` bij de nieuwste [release](../../releases/latest).
 
 **Claude (web en desktop-app).** Ga naar Instellingen, onderdeel Skills, en upload het bestand. Zie je die optie niet, dan staan skills voor jouw account nog uit; in een organisatie regelt de beheerder dat.
+
+**ChatGPT.** Skills werken ook in ChatGPT, voorlopig alleen bij Business, Enterprise, Healthcare en Edu. Kies in ChatGPT bij Skills voor toevoegen en upload vanaf je computer (zie de [uitleg van OpenAI](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)). Een `.skill`-bestand is een zip; hernoem het zo nodig naar `stappenplan-energiehubs.zip`. Wij hebben de skill vooral in Claude getest.
 
 **Claude Code.** Zet de map `stappenplan-energiehubs/` in je skills-map:
 
@@ -132,7 +144,7 @@ An energy hub is a group of businesses, often on a business park, that share gri
 
 **Example questions.** "We are eight companies and just finished the analysis. What is our next step?" · "Make a task list for step 4 if we go for a GTO." · "What is the difference between cable pooling and a direct line?"
 
-**Installation.** Download `stappenplan-energiehubs.skill` from the latest [release](../../releases/latest). In Claude (web or desktop app), upload it under Settings → Skills. In Claude Code, copy the folder `stappenplan-energiehubs/` to `~/.claude/skills/`.
+**Installation.** Download `stappenplan-energiehubs.skill` from the latest [release](../../releases/latest). In Claude (web or desktop app), upload it under Settings → Skills. In Claude Code, copy the folder `stappenplan-energiehubs/` to `~/.claude/skills/`. ChatGPT supports the same skill format on Business, Enterprise, Healthcare and Edu plans: upload it under Skills (rename the file to `.zip` if needed). We have mainly tested the skill in Claude.
 
 **Please note.** The skill is a snapshot. Grid operator rules and products change quickly, so [energiehubs.nl/stappenplan](https://energiehubs.nl/stappenplan) is always leading. Claude can make mistakes: check important decisions with your grid operator, advisor or process manager. Feedback is welcome at [info@energiehubs.nl](mailto:info@energiehubs.nl).
 
