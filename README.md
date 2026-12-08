@@ -2,6 +2,8 @@
 
 # Stappenplan Energiehubs als Claude-skill
 
+*English summary: see [English](#english) below.*
+
 Het [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) van het Kennisplatform Energiehubs, als skill voor [Claude](https://claude.ai). Met deze skill kent Claude het hele stappenplan: alle stappen, alle checklist-items en de uitleg erbij. Je kunt dan bijvoorbeeld vragen:
 
 - *"We zijn met acht bedrijven en hebben net de analyse gedaan. Wat is onze volgende stap?"*
@@ -90,4 +92,26 @@ Het [Kennisplatform Energiehubs](https://energiehubs.nl) helpt ondernemers, over
 
 ---
 
-*English: a Claude skill containing the full Dutch roadmap for setting up an energy hub (Stappenplan Energiehubs, version 3.0) by the Dutch knowledge platform on energy hubs. Claude answers in the language of your question. [About us (EN)](https://energiehubs.nl/en-en/knowledge-platform-energyhubs)*
+## English
+
+This repository contains the [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) (energy hub roadmap) of the Dutch Kennisplatform Energiehubs, packaged as a skill for [Claude](https://claude.ai). With the skill installed, Claude knows the complete roadmap: every step, every checklist item and the guidance that goes with it. It answers in the language of your question and links to the relevant pages on energiehubs.nl. The content itself is in Dutch.
+
+An energy hub is a group of businesses, often on a business park, that share grid capacity and coordinate how they generate, store and use electricity. In the Netherlands this is one of the main answers to grid congestion.
+
+**What's included.** Version 3.0 of the roadmap, as published on energiehubs.nl on December 8, 2026:
+
+- 10 steps in 5 phases: Orientation (0), Exploration (1–3), Plan & Design (4–5), Realization (6–7) and Operation (8–9)
+- 187 checklist items: a general checklist for every step and, from step 3 onward, additional tasks per solution type: group transmission agreement (GTO), group capacity restriction contract (G-CSC), closed distribution system, cable pooling and direct line
+- for each step: the goal, when the step is complete, and practical notes
+- for each task: an explanation, how to do it, which experts can help, tips and warnings, and related tools and articles
+- a reading guide, a comparison table of the solution types and an overview of roles
+
+Not yet included: the orientation check (wizard) on what you can do on your own and when to team up with others. It will follow in a later version.
+
+**Example questions.** "We are eight companies and just finished the analysis. What is our next step?" · "Make a task list for step 4 if we go for a GTO." · "What is the difference between cable pooling and a direct line?"
+
+**Installation.** Download `stappenplan-energiehubs.skill` from the latest [release](../../releases/latest). In Claude (web or desktop app), upload it under Settings → Skills. In Claude Code, copy the folder `stappenplan-energiehubs/` to `~/.claude/skills/`.
+
+**Please note.** The skill is a snapshot. Grid operator rules and products change quickly, so [energiehubs.nl/stappenplan](https://energiehubs.nl/stappenplan) is always leading. Claude can make mistakes: check important decisions with your grid operator, advisor or process manager. Feedback is welcome at [info@energiehubs.nl](mailto:info@energiehubs.nl).
+
+**About.** The Kennisplatform Energiehubs helps entrepreneurs, governments and advisors with practical knowledge, tools and examples on energy hubs. It is an initiative of the Dutch Ministry of Economic Affairs and Climate Policy, the Netherlands Enterprise Agency (RVO), Netbeheer Nederland and the Programma Verduurzaming Bedrijventerreinen (PVB). [About us (EN)](https://energiehubs.nl/en-en/knowledge-platform-energyhubs)
